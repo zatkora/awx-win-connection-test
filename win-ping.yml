@@ -1,0 +1,7 @@
+﻿- name: Validate Windows connectivity
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Test WinRM connection with win_ping
+      ansible.windows.win_ping:
